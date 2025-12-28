@@ -1,0 +1,105 @@
+.header{
+width: 1920px;
+height: 700px;
+background-color: #EEEFF1;
+
+}
+
+.first-screen__menu{
+ display: flex;               
+  gap: 40px;
+  margin-left: 400px;
+}
+
+.first-screen__menu_item{
+    margin-top: 80px;
+    color: #000000;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 164%;
+    letter-spacing: 0.1em;
+}
+
+.name__page{
+    margin-top: 162px;
+    margin-left: 399px;
+    font-family: 'Roboto', sans-serif;
+    color: #000000;
+    font-weight: 500px;
+    font-size: 48px;
+    line-height: 164%;
+}
+
+.description__name__page{
+    margin-top: 60px;
+    margin-left: 399px;
+    font-family: 'Roboto', sans-serif;
+    color: #727272;
+    width: 540px;
+    height: 67px;
+    font-weight: 400px;
+    font-size: 16px;
+    line-height: 164%;
+}
+
+.button{
+    width: 225px;
+    height: 65px;
+    margin-top: 65px;
+    margin-left: 399px;
+    background-color:#34547A;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 164%;
+    letter-spacing: 0.1em;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+}
+
+.main{
+
+  width: 1920px;
+height: 359px;
+background-color: #f9f9f9;  
+}
+
+.main__block{
+    
+    margin-left: 690px;
+    width: 540px;
+    height: 147px;
+}
+
+.main__name{
+    padding-top: 112px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 100%;
+    color: #000000;
+    text-align: center;
+}
+
+.main__description{
+    margin-top: 50px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 164%;
+    color: #727272;
+    text-align: center;
+}
+
+.footer{
+    width: 1920px;
+    height: 250px;
+    background-color:#34547A; 
+}
+
+
+
+
+    
+    
